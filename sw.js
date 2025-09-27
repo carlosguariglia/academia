@@ -1,17 +1,19 @@
 const CACHE_NAME = 'ruleta-trainer-v1';
 const urlsToCache = [
   '/',
-  '/frontend/src/pages/index.html',
-  '/frontend/src/pages/login.html',
-  '/frontend/src/pages/register.html',
-  '/frontend/src/pages/main.html',
-  '/frontend/src/pages/patentes.html',
-  '/frontend/src/services/main.js',
-  '/frontend/src/services/patentes.js',
-  '/frontend/src/services/login.js',
-  '/frontend/src/services/register.js',
-  '/frontend/src/styles/auth.css',
+  '/index.html',
+  '/login.html',
+  '/register.html',
+  '/main.html',
+  '/patentes.html',
+  '/main.js',
+  '/patentes.js',
+  '/login.js',
+  '/register.js',
+  '/auth.css',
   '/manifest.json',
+  '/icon-192.png',
+  '/icon-512.png'
   // agrega aquí otros archivos si los necesitas
 ];
 
