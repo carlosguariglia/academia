@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juego de las Patentes</title>
+  <link rel="stylesheet" href="../styles/auth.css">
+</head>
+<body>
+  <div class="main-container">
+    <header>
+      <h2>Juego de las Patentes</h2>
+  <a href="main.html"><button class="menu-btn">Volver al menú</button></a>
+    </header>
+    <section class="patentes-panel">
+      <label for="input-num">Número de 3 cifras:</label>
+      <input type="number" id="input-num" min="100" max="999" value="137">
+      <div class="patentes-actions">
+        <button id="btn-mult2">×2</button>
+        <button id="btn-div2">÷2</button>
+      </div>
+      <div id="patentes-operacion" class="patentes-operacion"></div>
+      <div class="patentes-select">
+        <label for="denom">Denominación ($):</label>
+        <select id="denom">
+          <option value="2">2</option>
+          <option value="20">20</option>
+          <option value="200">200</option>
+          <option value="2000">2.000</option>
+          <option value="20000">20.000</option>
+          <option value="5">5</option>
+          <option value="50">50</option>
+          <option value="500">500</option>
+          <option value="5000">5.000</option>
+          <option value="50000">50.000</option>
+        </select>
+      </div>
+      <div id="patentes-resultado" class="patentes-resultado"></div>
+    </section>
+  </div>
+  <script src="../services/patentes.js"></script>
+</body>
+</html>

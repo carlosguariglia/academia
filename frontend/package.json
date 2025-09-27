@@ -1,0 +1,10 @@
+{
+  "name": "ruleta-trainer-frontend",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "echo 'Abrir index.html en navegador'"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
